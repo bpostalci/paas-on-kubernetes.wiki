@@ -16,9 +16,9 @@ Before starting you need to install 'minikube' 'kubectl' and 'docker' tools to y
 
 ### Build docker images of each service
 
-    docker build -f html-operations/Dockerfile -t html-operations
-    docker build -f html-syntax-checker/Dockerfile -t html-syntax-checker
-    docker build -f html-beautifier/Dockerfile -t html-beautifier
+    docker build -f html-operations/Dockerfile -t html-operations .
+    docker build -f html-syntax-checker/Dockerfile -t html-syntax-checker .
+    docker build -f html-beautifier/Dockerfile -t html-beautifier .
 
 ### Validate images are successfully created
 
